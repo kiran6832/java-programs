@@ -1,0 +1,27 @@
+DATE:20-05-2025
+__________________
+
+1.Arthematic operators(+,-,*,/)
+2.concatenate operator(||)
+3.comparision operator (=,!= or <>) 
+4.realational (<,>,<=,>=)
+5.logical (and (&),or(||)
+6.special operators
+---->IN
+-----> NOT IN
+------> BETWEEN
+------> NOT BETWEEN
+------> IS
+------>IS NOT
+------>LIKE
+------>NOT LIKE
+
+DATE:21-05-2025
+__________________
+ SQL Overview
+ DDL---  create , Remove, Alter ,drop, Truncate
+DML---Insert, update, delete
+DCL---- Grant, Revoke
+TCL ----- commit, rollback, save point
+DQL----select, select all, projection, joins
+
